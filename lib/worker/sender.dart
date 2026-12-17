@@ -24,9 +24,6 @@ Future<List<llama.Message>> getHistory([String? addToSystem]) async {
     system +=
         "\nYou must not use markdown or any other formatting language in any way!";
   }
-  if (prefs!.getBool("noThink") ?? false) {
-    system += " /no_think";
-  }
   if (addToSystem != null) {
     system += "\n$addToSystem";
   }
@@ -228,7 +225,8 @@ Future<String> send(String value, BuildContext context, Function setState,
             request: llama.GenerateChatCompletionRequest(
                 model: model!,
                 messages: history,
-                keepAlive: int.parse(prefs!.getString("keepAlive") ?? "300")),
+                keepAlive: int.parse(prefs!.getString("keepAlive") ?? "300"),
+                think: (prefs!.getBool("noThink") ?? false) ? false : null),
           )
           .timeout(Duration(
               seconds: (30.0 * (prefs!.getDouble("timeoutMultiplier") ?? 1.0))
@@ -262,7 +260,8 @@ Future<String> send(String value, BuildContext context, Function setState,
             request: llama.GenerateChatCompletionRequest(
                 model: model!,
                 messages: history,
-                keepAlive: int.parse(prefs!.getString("keepAlive") ?? "300")),
+                keepAlive: int.parse(prefs!.getString("keepAlive") ?? "300"),
+                think: (prefs!.getBool("noThink") ?? false) ? false : null),
           )
           .timeout(Duration(
               seconds: (30.0 * (prefs!.getDouble("timeoutMultiplier") ?? 1.0))
