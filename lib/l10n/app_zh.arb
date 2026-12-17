@@ -83,6 +83,7 @@
   "settingsUseSystem": "使用系统信息",
   "settingsUseSystemDescription": "使用模型内嵌代替系统级别的消息。对于具有模型描述文件的模型可能会有用。",
   "settingsDisableMarkdown": "禁用Markdown",
+  "settingsNoThink": "无思考模式",
   "settingsBehaviorNotUpdatedForOlderChats": "行为设置未针对旧聊天进行更新",
   "settingsShowModelTags": "显示模型标签",
   "settingsPreloadModels": "预加载模型",

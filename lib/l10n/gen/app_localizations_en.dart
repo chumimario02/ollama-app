@@ -285,6 +285,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsDisableMarkdown => 'Disable markdown';
 
   @override
+  String get settingsNoThink => 'No think mode';
+
+  @override
   String get settingsBehaviorNotUpdatedForOlderChats => 'Behavior settings are not updated for older chats';
 
   @override

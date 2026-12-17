@@ -445,6 +445,11 @@
         "description": "Text displayed as description for disable markdown toggle",
         "context": "Visible in the settings view"
     },
+    "settingsNoThink": "No think mode",
+    "@settingsNoThink": {
+        "description": "Text displayed as description for no think mode toggle",
+        "context": "Visible in the settings view"
+    },
     "settingsBehaviorNotUpdatedForOlderChats": "Behavior settings are not updated for older chats",
     "@settingsBehaviorNotUpdatedForOlderChats": {
         "description": "Text displayed when behavior settings are not updated for older chats",

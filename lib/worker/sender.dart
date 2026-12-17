@@ -24,6 +24,9 @@ Future<List<llama.Message>> getHistory([String? addToSystem]) async {
     system +=
         "\nYou must not use markdown or any other formatting language in any way!";
   }
+  if (prefs!.getBool("noThink") ?? false) {
+    system += " /no_think";
+  }
   if (addToSystem != null) {
     system += "\n$addToSystem";
   }

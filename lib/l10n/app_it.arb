@@ -83,6 +83,7 @@
   "settingsUseSystem": "Usa Messaggio di sistema",
   "settingsUseSystemDescription": "Disabilita l'impostazione del messaggio di sistema sopra e utilizza invece quello del modello. Può essere utile per i modelli con file di modello",
   "settingsDisableMarkdown": "Disabilita markdown",
+  "settingsNoThink": "Modalità no think",
   "settingsBehaviorNotUpdatedForOlderChats": "Le impostazioni sul comportamento non vengono aggiornate per le chat meno recenti",
   "settingsShowModelTags": "Visualizza tags modello",
   "settingsPreloadModels": "Precarica modello",

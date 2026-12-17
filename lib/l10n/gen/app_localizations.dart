@@ -601,6 +601,12 @@ abstract class AppLocalizations {
   /// **'Disable markdown'**
   String get settingsDisableMarkdown;
 
+  /// Text displayed as description for no think mode toggle
+  ///
+  /// In en, this message translates to:
+  /// **'No think mode'**
+  String get settingsNoThink;
+
   /// Text displayed when behavior settings are not updated for older chats
   ///
   /// In en, this message translates to:

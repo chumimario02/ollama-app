@@ -83,6 +83,7 @@
   "settingsUseSystem": "Systemnachricht verwenden",
   "settingsUseSystemDescription": "Deaktiviere das Setzen der obigen Systemnachricht und benutze stattdessen die des Modells. Kann nützlich für Modelle mit Model-Files sein",
   "settingsDisableMarkdown": "Markdown deaktivieren",
+  "settingsNoThink": "No-Think-Modus",
   "settingsBehaviorNotUpdatedForOlderChats": "Verhaltenseinstellungen werden nicht für ältere Chats aktualisiert",
   "settingsShowModelTags": "Model-Tags anzeigen",
   "settingsPreloadModels": "Modelle vorladen",

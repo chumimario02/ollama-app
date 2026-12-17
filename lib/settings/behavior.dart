@@ -97,6 +97,14 @@ class _ScreenSettingsBehaviorState extends State<ScreenSettingsBehavior> {
                         selectionHaptic();
                         prefs!.setBool("noMarkdown", value);
                         setState(() {});
+                      }),
+                      toggle(
+                          context,
+                          AppLocalizations.of(context)!.settingsNoThink,
+                          (prefs!.getBool("noThink") ?? false), (value) {
+                        selectionHaptic();
+                        prefs!.setBool("noThink", value);
+                        setState(() {});
                       })
                     ]),
                   ),

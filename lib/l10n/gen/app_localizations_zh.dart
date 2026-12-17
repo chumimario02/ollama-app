@@ -284,6 +284,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsDisableMarkdown => '禁用Markdown';
 
   @override
+  String get settingsNoThink => '无思考模式';
+
+  @override
   String get settingsBehaviorNotUpdatedForOlderChats => '行为设置未针对旧聊天进行更新';
 
   @override

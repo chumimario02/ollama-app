@@ -83,6 +83,7 @@
   "settingsUseSystem": "Sistem mesajını kullan",
   "settingsUseSystemDescription": "Yukarıdaki sistem mesajını ayarlamayı devre dışı bırakır ve bunun yerine modelin mesajını kullanır. Model dosyaları olan modeller için yararlı olabilir",
   "settingsDisableMarkdown": "Markdown''ı devre dışı bırak",
+  "settingsNoThink": "Düşünmeyi devre dışı bırak",
   "settingsBehaviorNotUpdatedForOlderChats": "Davranış ayarları eski sohbetler için güncellenmez",
   "settingsShowModelTags": "Model etiketlerini göster",
   "settingsPreloadModels": "Ön yükleme modelleri",

@@ -285,6 +285,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get settingsDisableMarkdown => 'Markdown\'\'ı devre dışı bırak';
 
   @override
+  String get settingsNoThink => 'Düşünmeyi devre dışı bırak';
+
+  @override
   String get settingsBehaviorNotUpdatedForOlderChats => 'Davranış ayarları eski sohbetler için güncellenmez';
 
   @override
